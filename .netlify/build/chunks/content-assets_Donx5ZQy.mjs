@@ -4,7 +4,7 @@ const __ASTRO_IMAGE_IMPORT_ZetikH = new Proxy({"src":"/_astro/houston.CZZyCf7p.w
 								return structuredClone(target);
 							}
 							if (name === 'fsPath') {
-								return "/Users/fabianhtml/dev/9punto5/docs/src/assets/houston.webp";
+								return "/workspace/src/assets/houston.webp";
 							}
 							
 							return target[name];

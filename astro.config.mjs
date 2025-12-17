@@ -149,6 +149,10 @@ export default defineConfig({
 						{ label: 'Overview', link: '/recursos/overview' },
 						{ label: 'Guías', link: '/recursos/guias/overview' },
 						{ label: 'Operativo', link: '/recursos/operativo/overview' },
+						{
+							label: 'Perfiles',
+							items: [{ label: 'Alicia', link: '/recursos/perfiles/alicia' }],
+						},
 						{ label: 'Templates', link: '/recursos/templates/overview' },
 					],
 				},
