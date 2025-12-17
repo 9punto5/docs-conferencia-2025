@@ -6,7 +6,7 @@ import { A as AstroError, R as ResponseSentError, o as originPathnameSymbol, F a
 import 'clsx';
 import { serialize, parse } from 'cookie';
 import 'html-escaper';
-import { u as useTranslations } from './chunks/translations_R3Ef5A5O.mjs';
+import { u as useTranslations } from './chunks/translations_ZPS0cP0a.mjs';
 
 const DELETED_EXPIRATION = /* @__PURE__ */ new Date(0);
 const DELETED_VALUE = "deleted";
