@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+
+  /* Editorial, high-contrast neutrals */
+  --bg: 0 0% 100%;
+  --surface: 0 0% 99%;
+  --text: 222 47% 11%;
+  --muted: 215 16% 47%;
+  --border: 220 13% 91%;
+
+  /* Accent (professional, calm) */
+  --accent: 222 47% 11%;
+  --accent-2: 204 94% 43%;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: hsl(var(--bg));
+  color: hsl(var(--text));
+  text-rendering: geometricPrecision;
+}
+
+::selection {
+  background: hsl(var(--accent-2) / 0.18);
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
